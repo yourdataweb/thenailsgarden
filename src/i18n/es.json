@@ -1,212 +1,211 @@
 {
- "lang": "es",
- "locale": "es_ES",
- "ogLocale": "es_ES",
- "pathPrefix": "../",
- "countryName": "España",
- "brand_sub": "Centre de bellesa · Vilanova i la Geltrú",
- "nav": {
-  "s1": "El salón",
-  "s2": "Servicios",
-  "s3": "La visita",
-  "s4": "Cuidado",
-  "s5": "Opiniones",
-  "contact": "Contacto",
-  "skip": "Ve al contenido principal",
-  "label": "Navegación principal"
- },
- "hero": {
-  "eyebrow": "Plaça Portal de Sitges, local 1 · Vilanova i la Geltrú",
-  "title": "The nails garden, centre de bellesa a Vilanova",
-  "subtitle": "The nails garden és centre de bellesa a Plaça Portal de Sitges, local 1, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
-  "ctaPrimary": "Pedir cita",
-  "ctaSecondary": "Cómo llegar",
-  "fact1": "Centre de bellesa a Vilanova i la Geltrú",
-  "fact2": "Atenció directa",
-  "fact3": "Telèfon de contacte",
-  "viewOnGoogle": "Ver la ficha en Google",
-  "photoAlt": "Interior de centre de bellesa The nails garden",
-  "photoCredit": "Foto"
- },
- "about": {
-  "eyebrow": "La tienda",
-  "title": "Belleza hecha con tiempo y criterio",
-  "lead": "Un centro donde cada servicio empieza mirando qué necesita la piel y termina con una explicación de cómo cuidarla en casa.",
-  "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-  "body2": "Els clients en destaquen el tracte i la claredat. The nails garden treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
-  "fact1Label": "On som",
-  "fact1Value": "Plaça Portal de Sitges",
-  "fact2Label": "Servei",
-  "fact2Value": "A Vilanova i la comarca",
-  "fact3Label": "Contacte",
-  "fact3Value": "Directe",
-  "fact4Label": "Feina",
-  "fact4Value": "Amb pressupost previ"
- },
- "features": {
-  "eyebrow": "Servicios",
-  "title": "Qué se hace",
-  "lead": "Estos son los servicios habituales. Si lo que necesitas no está, pregúntalo.",
-  "items": {
-   "p1": {
-    "title": "Tratamientos faciales",
-    "text": "Limpieza, hidratación y lo que pide cada tipo de piel."
-   },
-   "p2": {
-    "title": "Depilación",
-    "text": "Con cera o láser, según la zona y el tipo de piel."
-   },
-   "p3": {
-    "title": "Manicura",
-    "text": "Corte, forma y esmalte, con el tiempo que necesita."
-   },
-   "p4": {
-    "title": "Maquillaje",
-    "text": "Para un día concreto o para aprender a hacerlo uno mismo."
-   },
-   "p5": {
-    "title": "Masaje",
-    "text": "Para desconectar y bajar el nivel de tensión."
-   },
-   "p6": {
-    "title": "Consejo en casa",
-    "text": "Qué hacer entre sesión y sesión para que dure."
-   }
+  "lang": "es",
+  "locale": "es_ES",
+  "ogLocale": "es_ES",
+  "pathPrefix": "../",
+  "countryName": "España",
+  "brand_sub": "Centre de bellesa · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "El salón",
+    "s2": "Servicios",
+    "s3": "La visita",
+    "s4": "Cuidado",
+    "s5": "Opiniones",
+    "contact": "Contacto",
+    "skip": "Ve al contenido principal",
+    "label": "Navegación principal"
+  },
+  "hero": {
+    "eyebrow": "Plaça Portal de Sitges, local 1 · Vilanova i la Geltrú",
+    "title": "The nails garden, centre de bellesa a Vilanova",
+    "subtitle": "The nails garden és centre de bellesa a Plaça Portal de Sitges, local 1, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "ctaPrimary": "Pedir cita",
+    "ctaSecondary": "Cómo llegar",
+    "fact1": "Centre de bellesa a Vilanova i la Geltrú",
+    "fact2": "Atenció directa",
+    "fact3": "Telèfon de contacte",
+    "viewOnGoogle": "Ver la ficha en Google",
+    "photoAlt": "Interior de centre de bellesa The nails garden",
+    "photoCredit": "Foto"
+  },
+  "about": {
+    "eyebrow": "La tienda",
+    "title": "Belleza hecha con tiempo y criterio",
+    "lead": "Un centro donde cada servicio empieza mirando qué necesita la piel y termina con una explicación de cómo cuidarla en casa.",
+    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+    "body2": "Els clients en destaquen el tracte i la claredat. The nails garden treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
+    "fact1Label": "On som",
+    "fact1Value": "Plaça Portal de Sitges",
+    "fact2Label": "Servei",
+    "fact2Value": "A Vilanova i la comarca",
+    "fact3Label": "Contacte",
+    "fact3Value": "Directe",
+    "fact4Label": "Feina",
+    "fact4Value": "Amb pressupost previ"
+  },
+  "features": {
+    "eyebrow": "Servicios",
+    "title": "Qué se hace",
+    "lead": "Estos son los servicios habituales. Si lo que necesitas no está, pregúntalo.",
+    "items": {
+      "p1": {
+        "title": "Tratamientos faciales",
+        "text": "Limpieza, hidratación y lo que pide cada tipo de piel."
+      },
+      "p2": {
+        "title": "Depilación",
+        "text": "Con cera o láser, según la zona y el tipo de piel."
+      },
+      "p3": {
+        "title": "Manicura",
+        "text": "Corte, forma y esmalte, con el tiempo que necesita."
+      },
+      "p4": {
+        "title": "Maquillaje",
+        "text": "Para un día concreto o para aprender a hacerlo uno mismo."
+      },
+      "p5": {
+        "title": "Masaje",
+        "text": "Para desconectar y bajar el nivel de tensión."
+      },
+      "p6": {
+        "title": "Consejo en casa",
+        "text": "Qué hacer entre sesión y sesión para que dure."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "La visita",
+    "title": "Cómo es venir aquí",
+    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "note": "Si tienes que cambiar la hora, avisa con margen: el tiempo de tu cita es el de otra persona.",
+    "items": {
+      "s1": {
+        "title": "Pides hora",
+        "text": "Por teléfono o pasando por el salón, con el servicio que quieres hacerte."
+      },
+      "s2": {
+        "title": "Se habla",
+        "text": "Qué quieres, qué se puede hacer y cuánto tiempo necesita, antes de empezar."
+      },
+      "s3": {
+        "title": "Se trabaja",
+        "text": "Con el tiempo reservado y sin prisas."
+      },
+      "s4": {
+        "title": "Sales con el cómo",
+        "text": "Cómo mantenerlo en casa y cuándo volver."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Cuidado e higiene",
+    "title": "El criteri és el servei",
+    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "note": "Si es la primera vez, di qué has probado antes: ayuda a no repetir lo que no ha funcionado.",
+    "chip1": "Atenció directa",
+    "chip2": "Pressupost clar",
+    "chip3": "Feina acabada",
+    "chip4": "Seguiment"
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "Lo que dicen los clientes",
+    "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
+    "starsLabel": "{n} de 5 estrellas",
+    "reviewsWord": "opiniones",
+    "onGoogle": "en Google",
+    "readAll": "Leer todas las opiniones",
+    "items": {
+      "r1": {
+        "text": "The best beauty center in Vilanova. Very friendly treatment, the owner is very professional and knows how to advise you according to your needs.",
+        "author": "Alba Alberich Abalo",
+        "meta": "5 years ago",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "Excellent service, very good quality. I've been going there for years for manicures, pedicures, waxing, eyelash extensions...",
+        "author": "Edurne Galofre Rodríguez",
+        "meta": "5 years ago",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "The girls were super friendly and attentive... Very professional... I recommend them 100%.",
+        "author": "Vicky Posse",
+        "meta": "6 years ago",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Pedir cita",
+    "lead": "El teléfono es la vía más rápida para encontrar hora. Si prefieres pasarte, el salón está cerca.",
+    "addressLabel": "Dirección",
+    "phoneNote": "Llamada directa al salón.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Ficha en Google",
+    "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
+    "mapLoad": "Cargar el mapa",
+    "mapTitle": "Mapa con la ubicación del salón",
+    "ctaCall": "Llamar a la tienda",
+    "ctaDirections": "Indicaciones",
+    "whatsappCta": "Escribir por WhatsApp"
+  },
+  "footer": {
+    "tagline": "Centre de bellesa a Plaça Portal de Sitges, local 1, Vilanova i la Geltrú.",
+    "navTitle": "Secciones",
+    "contactTitle": "Contacto",
+    "legalTitle": "Información",
+    "siteLink": "Ficha en Google",
+    "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
+  },
+  "meta": {
+    "title": "The nails garden · The nails garden, centre de bellesa a Vilanova · Vilanova i la Geltrú",
+    "description": "Centre de bellesa a Plaça Portal de Sitges, local 1, Vilanova i la Geltrú. The nails garden, amb atenció directa i telèfon de contacte.",
+    "ogAlt": "The nails garden, centre de bellesa a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Centre de bellesa · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Aceptar",
+    "reject": "Solo esenciales",
+    "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
+  },
+  "a11y": {
+    "langSwitch": "Cambio de idioma",
+    "menuToggle": "Abre el menú"
+  },
+  "offer": {
+    "kicker": "La hemos hecho a medida para tu negocio",
+    "title": "Solo tienes que decidir si la quieres.",
+    "lead": "",
+    "priceWasLabel": "Hacerla desde cero",
+    "priceWas": "800 – 1.800 € + mantenimiento",
+    "priceNowLabel": "Con nosotros",
+    "priceNow": "120 €",
+    "priceNowNote": "al año + IVA",
+    "priceEquiv": "",
+    "features": [
+      "Subdominio y hosting incluido",
+      "En catalán, castellano e inglés",
+      "Diseñado para móvil, tableta y ordenador",
+      "Con una selección de las mejores reseñas de tus clientes en Google"
+    ],
+    "until": "En línea hasta el",
+    "days": "Quedan {n} días",
+    "cta": "Me la quedo",
+    "ctaPhone": "Llama y quédate con ella",
+    "ctaMail": "Escríbenos y quédate con ella",
+    "contact": "Habla con alguien del equipo",
+    "call": "Llámanos",
+    "close": "Cerrar",
+    "pill": "¿Qué pasa con esta web?",
+    "foot": "{terms}",
+    "termsLabel": "Condiciones",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Tu web por"
   }
- },
- "menu": {
-  "eyebrow": "La visita",
-  "title": "Cómo es venir aquí",
-  "lead": "Trucar, explicar què cal i acordar quan es fa.",
-  "note": "Si tienes que cambiar la hora, avisa con margen: el tiempo de tu cita es el de otra persona.",
-  "items": {
-   "s1": {
-    "title": "Pides hora",
-    "text": "Por teléfono o pasando por el salón, con el servicio que quieres hacerte."
-   },
-   "s2": {
-    "title": "Se habla",
-    "text": "Qué quieres, qué se puede hacer y cuánto tiempo necesita, antes de empezar."
-   },
-   "s3": {
-    "title": "Se trabaja",
-    "text": "Con el tiempo reservado y sin prisas."
-   },
-   "s4": {
-    "title": "Sales con el cómo",
-    "text": "Cómo mantenerlo en casa y cuándo volver."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Cuidado e higiene",
-  "title": "El criteri és el servei",
-  "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
-  "note": "Si es la primera vez, di qué has probado antes: ayuda a no repetir lo que no ha funcionado.",
-  "chip1": "Atenció directa",
-  "chip2": "Pressupost clar",
-  "chip3": "Feina acabada",
-  "chip4": "Seguiment"
- },
- "reviews": {
-  "eyebrow": "Opiniones",
-  "title": "Lo que dicen los clientes",
-  "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
-  "starsLabel": "{n} de 5 estrellas",
-  "reviewsWord": "opiniones",
-  "onGoogle": "en Google",
-  "readAll": "Leer todas las opiniones",
-  "items": {
-   "r1": {
-    "text": "The best beauty center in Vilanova. Very friendly treatment, the owner is very professional and knows how to advise you according to your needs.",
-    "author": "Alba Alberich Abalo",
-    "meta": "5 years ago",
-    "stars": "5"
-   },
-   "r2": {
-    "text": "Excellent service, very good quality. I've been going there for years for manicures, pedicures, waxing, eyelash extensions...",
-    "author": "Edurne Galofre Rodríguez",
-    "meta": "5 years ago",
-    "stars": "5"
-   },
-   "r3": {
-    "text": "The girls were super friendly and attentive... Very professional... I recommend them 100%.",
-    "author": "Vicky Posse",
-    "meta": "6 years ago",
-    "stars": "5"
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contacto",
-  "title": "Pedir cita",
-  "lead": "El teléfono es la vía más rápida para encontrar hora. Si prefieres pasarte, el salón está cerca.",
-  "addressLabel": "Dirección",
-  "phoneNote": "Llamada directa al salón.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Ficha en Google",
-  "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
-  "mapLoad": "Cargar el mapa",
-  "mapTitle": "Mapa con la ubicación del salón",
-  "ctaCall": "Llamar a la tienda",
-  "ctaDirections": "Indicaciones",
-  "whatsappCta": "Escribir por WhatsApp"
- },
- "footer": {
-  "tagline": "Centre de bellesa a Plaça Portal de Sitges, local 1, Vilanova i la Geltrú.",
-  "navTitle": "Secciones",
-  "contactTitle": "Contacto",
-  "legalTitle": "Información",
-  "siteLink": "Ficha en Google",
-  "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
- },
- "meta": {
-  "title": "The nails garden · The nails garden, centre de bellesa a Vilanova · Vilanova i la Geltrú",
-  "description": "Centre de bellesa a Plaça Portal de Sitges, local 1, Vilanova i la Geltrú. The nails garden, amb atenció directa i telèfon de contacte.",
-  "ogAlt": "The nails garden, centre de bellesa a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Centre de bellesa · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Aceptar",
-  "reject": "Solo esenciales",
-  "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
- },
- "a11y": {
-  "langSwitch": "Cambio de idioma",
-  "menuToggle": "Abre el menú"
- },
- "offer": {
-  "kicker": "La hemos hecho a medida para tu negocio",
-  "title": "Solo tienes que decidir si la quieres.",
-  "lead": "",
-  "priceWasLabel": "Hacerla desde cero",
-  "priceWas": "800 – 1.800 € + mantenimiento",
-  "priceNowLabel": "Con nosotros",
-  "priceNow": "120 €",
-  "priceNowNote": "al año + IVA",
-  "priceEquiv": "Son 10 € al mes, todo incluido.",
-  "features": [
-   "Tu dirección, tu teléfono y tu horario, tal como son",
-   "Tus opiniones de Google, sin inventar ninguna",
-   "En catalán, castellano e inglés",
-   "Subdominio y hosting incluido",
-   "Diseñado para móvil, tableta y ordenador"
-  ],
-  "until": "En línea hasta el",
-  "days": "Quedan {n} días",
-  "cta": "Me la quedo",
-  "ctaPhone": "Llama y quédate con ella",
-  "ctaMail": "Escríbenos y quédate con ella",
-  "contact": "Habla con alguien del equipo",
-  "call": "Llámanos",
-  "close": "Cerrar",
-  "pill": "¿Qué pasa con esta web?",
-  "foot": "{terms}",
-  "termsLabel": "Condiciones",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Tu web por"
- }
 }
