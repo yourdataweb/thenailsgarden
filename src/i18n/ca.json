@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Plaça Portal de Sitges, local 1 · Vilanova i la Geltrú",
     "title": "The nails garden, centre de bellesa a Vilanova",
-    "subtitle": "The nails garden és centre de bellesa a Plaça Portal de Sitges, local 1, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "subtitle": "The nails garden és centre de bellesa a Plaça Portal de Sitges, local 1, , a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
     "ctaPrimary": "Demanar cita",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Centre de bellesa a Vilanova i la Geltrú",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escriure per WhatsApp"
   },
   "footer": {
-    "tagline": "Centre de bellesa a Plaça Portal de Sitges, local 1, Vilanova i la Geltrú.",
+    "tagline": "Centre de bellesa a Plaça Portal de Sitges, local 1, , Vilanova i la Geltrú.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
@@ -163,7 +163,7 @@
   },
   "meta": {
     "title": "The nails garden · The nails garden, centre de bellesa a Vilanova · Vilanova i la Geltrú",
-    "description": "Centre de bellesa a Plaça Portal de Sitges, local 1, Vilanova i la Geltrú. The nails garden, amb atenció directa i telèfon de contacte.",
+    "description": "Centre de bellesa a Plaça Portal de Sitges, local 1, , Vilanova i la Geltrú. The nails garden, amb atenció directa i telèfon de contacte.",
     "ogAlt": "The nails garden, centre de bellesa a Vilanova i la Geltrú"
   },
   "brand": {
@@ -188,7 +188,7 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomes: català, castellà i anglès",
       "Preparada per a Google i per als assistents d'IA",
@@ -206,6 +206,6 @@
     "pill": "Què passa amb aquesta web?",
     "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

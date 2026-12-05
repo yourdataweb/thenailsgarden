@@ -1,6 +1,6 @@
 # The nails garden
 
-> Centre de bellesa a Plaça Portal de Sitges, local 1, Vilanova i la Geltrú. The nails garden, amb atenció directa i telèfon de contacte.
+> Centre de bellesa a Plaça Portal de Sitges, local 1, , Vilanova i la Geltrú. The nails garden, amb atenció directa i telèfon de contacte.
 
 Centre de bellesa · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://thenailsgarden.vilanovailageltru.info/) — default
-- [Español](https://thenailsgarden.vilanovailageltru.info/es/)
-- [English](https://thenailsgarden.vilanovailageltru.info/en/)
+- [Català](https://the-nails-garden.vilanovailageltru.info/) — default
+- [Español](https://the-nails-garden.vilanovailageltru.info/es/)
+- [English](https://the-nails-garden.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://thenailsgarden.vilanovailageltru.info
-- Sitemap: https://thenailsgarden.vilanovailageltru.info/sitemap.xml
+- Home: https://the-nails-garden.vilanovailageltru.info
+- Sitemap: https://the-nails-garden.vilanovailageltru.info/sitemap.xml
